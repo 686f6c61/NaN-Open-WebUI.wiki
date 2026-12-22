@@ -1,5 +1,5 @@
 ```mermaid
-flowchart LR
+flowchart TB
   N[Navegador] --> W[Open WebUI]
   W --> S[SearXNG]
   W --> T[Open Terminal]
