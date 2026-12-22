@@ -1,1 +1,1 @@
-[Repositorio](https://github.com/686f6c61/NaN-Open-WebUI) · [Versiones](https://github.com/686f6c61/NaN-Open-WebUI/releases) · [Incidencias](https://github.com/686f6c61/NaN-Open-WebUI/issues) · [NaN](https://nan.builders)
+[Licencia MIT](https://github.com/686f6c61/NaN-Open-WebUI/blob/main/LICENSE) · [Repositorio](https://github.com/686f6c61/NaN-Open-WebUI) · [Versiones](https://github.com/686f6c61/NaN-Open-WebUI/releases) · [Incidencias](https://github.com/686f6c61/NaN-Open-WebUI/issues) · [NaN](https://nan.builders)
