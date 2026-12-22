@@ -1,10 +1,10 @@
-```mermaid
-flowchart TB
-  N[Navegador] --> W[Open WebUI]
-  W --> S[SearXNG]
-  W --> T[Open Terminal]
-  W --> A[API de NaN]
-  S --> B[Buscadores públicos]
+```text
+Navegador
+   |
+Open WebUI
+   |-- SearXNG         -->  buscadores públicos
+   |-- Open Terminal   -->  internet
+   |-- API de NaN      -->  modelos
 ```
 
 | Pieza | Papel | Datos |
@@ -13,8 +13,6 @@ flowchart TB
 | SearXNG | Búsqueda web | Ninguno |
 | Open Terminal | Donde el modelo ejecuta órdenes | Volumen `nan-open-terminal-data` |
 | API de NaN | Modelos de chat, imagen, voz y documentos | Fuera de tu equipo |
-
-Open Terminal tiene también salida a internet.
 
 ## Qué añade este proyecto a Open WebUI
 
